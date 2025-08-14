@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <Script>
+        for (let i = 1; i <= 10; i++) {
+    if (i === 5) continue;
+    console.log(i);
+}
+
+let k = 2;
+while (k <= 10) {
+    if (k === 8) break;
+    if (k % 2 === 0) {
+        console.log(k);
+    }
+    k++;
+}
+
+let fruits = ["apple", "", "banana", "cherry", "" , "orange"];
+for (let fruit of fruits) {
+    if (fruit === "") continue;
+    console.log(fruit);
+}
+    </Script>
+</body>
+</html>

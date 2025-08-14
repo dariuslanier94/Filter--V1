@@ -1,0 +1,37 @@
+// create 1 of each data//
+let myString = "Hello, World!"; 
+let age =30;  
+let myBoolean = true;
+let myArray = [1, 2, 3, 4, 5];  
+let myObject = {
+    name: "Darius",
+    age: 30,
+    isStudent: false
+};
+
+
+//console log each data type//
+console.log(typeof myString);  // String
+console.log(typeof age);  // Number
+console.log(typeof myBoolean); // Boolean
+console.log(typeof myArray);   // Array
+console.log( typeof myObject);  // Object
+
+// create an empty object and 3 key value pairs using dot notation//
+let myEmptyObject = {};
+myEmptyObject.name = "Alice";
+myEmptyObject.age = 25;
+myEmptyObject.isEmployed = true;
+
+// sting interpolation
+let firstName = "Darius";
+let lastName = "Lanier";
+
+let sentence = `Hello ${firstName} ${lastName}. You are ${age} years old.
+Welcome to the world of JavaScript!`;
+console.log(sentence);
+
+// console log the sentence//
+let newSentence = "Hello " + firstName + " " + lastName + ". You are " + age + " years old. Welcome to the world of JavaScript!";
+
+console.log(newSentence);
